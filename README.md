@@ -100,11 +100,12 @@ Core controller of the application:
 
 ---
 
+## Auhors
+Joudy Bernard , Dalia El Samad and Mathew Tannous
+
+---
 ## How to Run
 
 1. Clone the repository:
 ```bash
 git clone https://github.com/your-username/smart-home-system.git
-
-## Auhors
-Joudy Bernard , Dalia El Samad and Mathew Tannous
